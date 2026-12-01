@@ -7,7 +7,6 @@
     {
       "n": 130,
       "file": "n130.cert",
-      "text_copy": "n130.cert.txt",
       "sha256": "3056cb4dd92927f671851b9866976a061fab3635daed5d3f676fffb570e1f565",
       "side_exact": "12971572518503349393832850076636691474305902182478289654941561/1089825507438012248624046765161000000000000000000000000000000",
       "side_decimal": "11.902430645982246204203037529443582414185848054084799798286852632919100179318129",
@@ -62,13 +61,12 @@
       "registry_revision": "f30d6405dcf36f9b9e3e031f855cd055fb44332c",
       "verification_scope": "Five exact routes accepted; some share code/ancestry. Initial closed-envelope touching variant was accepted locally but rejected by a public checker requiring strict wall clearance; adding1e-30 translation padding and2e-30 to the side passed all five routes. No optimizer retry.",
       "cohort_audit_status": "Independent exact-envelope and numerical-cohort review completed; unchanged relative geometry confirmed. Archival only, no credit recommendation.",
-      "licensing": "Pinned source MIT publisher declaration; verbatim copyright and permission notice included in n130-source-LICENSE.txt; no independent ownership audit",
-      "license_file": "n130-source-LICENSE.txt"
+      "licensing": "Pinned source MIT publisher declaration; verbatim copyright and permission notice included in LICENSE-n130; no independent ownership audit",
+      "license_file": "LICENSE-n130"
     },
     {
       "n": 299,
       "file": "n299.cert",
-      "text_copy": "n299.cert.txt",
       "sha256": "7e4964375418fdab9a78d12b2756ffca8c1386985468be7b0be2fbd030b9fd75",
       "side_exact": "49520681639553253091959720304954604907070758384704238109808721459262431205131612278389503816375037/2781903786522383536263046420444731316926020496322871983755429706465280000000000000000000000000000",
       "side_decimal": "17.801004434254111708002789788660855749553743592332097443775120017194927003806730",
@@ -149,7 +147,6 @@
       "registry_revision": "f30d6405dcf36f9b9e3e031f855cd055fb44332c",
       "verification_scope": "Five local exact routes accepted all303 squares/all45753 pairs; routes share some ancestry/code. Feasibility is independent of optimizer completion and the disclosed preflight sequencing defect.",
       "cohort_audit_status": "Independent v32 cohort/admission review completed: 890 scientific paths/272 unique plus 7 auxiliary/3 unique; all raw/projected/repaired geometry, 275 matching nonoptimizing repair-transform replays, 262 native inputs/primals, source axes/omission proofs, ranking/custody verified. Admission remains NONCOMPLIANT: pre-science pair-Jacobian coverage was zero. Five exact certificate checks are separate.",
-      "text_copy": "n303.cert.txt",
       "source_issue": "https://github.com/jlevy/squares/issues/930",
       "source_repository": "https://github.com/kenaznia-doga/s303-upper-bound",
       "source_commit": "b43ca090fc2ff5e750fecc71d8514298fe164514",
@@ -166,7 +163,7 @@
         "operation": "Rationalized no-strain control refinement; not common-translation/envelope-only"
       },
       "licensing": "Source certificates/data/text CC BY4.0; code MIT, per pinned publisher declaration. Attribution and change notice retained; not independent ownership audit.",
-      "license_file": "n303-source-LICENSE.md",
+      "license_file": "LICENSE-n303",
       "submitted": false,
       "registry_adopted": false,
       "material_gain_threshold": "1/1000000",
