@@ -7,8 +7,8 @@ prev:
   - [martian @ MARS 4 : benchmarking frontier models on conducting independent research          ]
   - [human @ Sandia : reinforcement learning environments for missile guidance systems           ]
   - [human @ Accenture : probabilistic inference for generating synthetic datasets               ]
-  - [human @ Oracle : tagging & observing mission-critical infrastructure                        ]
-  - [human @ Silicon Valley Clean Water : financial cost-benefit analysis of power infrastructure]
+  - [human @ Oracle : tagging mission-critical infrastructure                                    ]
+  - [human @ Silicon Valley Clean Water : financial cost-benefit analyses of power infrastructure]
   - [electro wizard @ Mission Cube : building a world record atmospheric bacterial sampling probe]
 hobbies:
     [spelunking, crochet, birdwatching, 🏎️, film, poker, 📸, TVRUHH, Katana Zero, SANABI, PvZGW2]
